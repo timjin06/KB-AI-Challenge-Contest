@@ -1,5 +1,5 @@
 .env
 venv/
 data/merchants.csv
-data/raw/__pycache__/
+data/raw/
 *.pyc
